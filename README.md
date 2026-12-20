@@ -1,4 +1,6 @@
 # University of Arizona ECE 275
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-blue.svg)](LICENSE)
+
 ### Dockerfile used to generate connorfuhrman/uariozna-ece275-tester image
 
 ## Purpose
@@ -19,6 +21,9 @@ run-test:
   script:
     - cd Tester && ctest -V
 ```
+
+## License
+This project is licensed under the MIT + NO CLAUDE License (MITNC-1.0), SPDX `LicenseRef-MITNC-1.0`. See [LICENSE](LICENSE) for the full terms.
 
 ## Contact
 Email: connorfuhrman at email dot arizona dot edu
